@@ -28629,7 +28629,7 @@ ajG:function ajG(a){this.a=a},
 ajH:function ajH(a){this.a=a},
 ajI:function ajI(a){this.a=a},
 aUO(){var s=t.S
-s=new A.pO(A.aUJ("http://localhost:8080"),new A.ae5(),new A.ajF(),A.te(!1,s),A.te(!1,s),A.aKk(),$.ac())
+s=new A.pO(A.aUJ("https://foodi-api-ikbz.onrender.com"),new A.ae5(),new A.ajF(),A.te(!1,s),A.te(!1,s),A.aKk(),$.ac())
 s.a9p()
 return s},
 pO:function pO(a,b,c,d,e,f,g){var _=this
@@ -98502,7 +98502,7 @@ m=o.a
 s=6
 return A.t(o.c.Bf(),$async$e8)
 case 6:l=c
-if(l==null)l="http://localhost:8080"
+if(l==null)l="https://foodi-api-ikbz.onrender.com"
 k=m.a
 k===$&&A.a()
 k=k.m6$
