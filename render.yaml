@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: foodi-api
+    runtime: docker
+    rootDir: foodi_api
+    plan: free
+    region: frankfurt
+    healthCheckPath: /actuator/health
+    envVars:
+      - key: DB_URL
+        value: jdbc:h2:mem:foodi;MODE=MySQL;DB_CLOSE_DELAY=-1
+      - key: DB_DRIVER
+        value: org.h2.Driver
+      - key: DB_USERNAME
+        value: sa
+      - key: DB_PASSWORD
+        value: ""
+
+  - type: web
+    name: foodi-app
+    runtime: static
+    buildCommand: echo "front prebuilt"
+    staticPublishPath: foodi_app/build/web

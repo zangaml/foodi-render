@@ -1,0 +1,30 @@
+Exportez les images depuis Figma (sélectionner le calque > Export > PNG, 2x)
+et déposez-les ici avec EXACTEMENT ces noms. Tant qu'un fichier manque,
+une icône le remplace.
+
+Fichier                 Calque Figma
+logo.png                logo (écran d'accueil)
+bamako_nuit.png         Page 8 : « Ville de Bamako au Mali la nuit 1 »
+icon_panier.png         Page 6 : image 7
+icon_adresse.png        Page 7 : image 18
+pay_orange.png          Page 7 : image 25
+pay_moov.png            Page 7 : image 26
+pay_wave.png            Page 7 : image 27
+pay_cash.png            Page 7 : image 28
+step_confirmee.png      Page 8 : image 38
+step_preparation.png    Page 8 : image 39
+step_livraison.png      (icône de l'étape 3)
+step_livree.png         Page 8 : image 43
+icon_position.png       Page4 : image 43 / 47 / 48
+nav_accueil.png         Pages10 : Accueil
+nav_rechercher.png      Pages10 : Rechercher
+nav_panier.png          Pages10 : Panier
+nav_profil.png          Pages10 : image 58
+avatar.png              Pages10 : image 59
+icon_reglages.png       Pages10 : image 60
+icon_commandes.png      Pages10 : image 61
+icon_adresses.png       Pages10 : image 62
+icon_apropos.png        Pages10 : image 63
+
+Les photos des restaurants et des plats viennent de l'API (imageUrl),
+pas de ce dossier.

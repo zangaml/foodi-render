@@ -1,0 +1,5 @@
+<!-- Version de développement uniquement : autorise HTTP vers l'API locale. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <application android:usesCleartextTraffic="true"/>
+</manifest>
